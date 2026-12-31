@@ -174,8 +174,11 @@ html {
 /*拡大した写真*/
 .photo-modal img {
     max-width: 100%;
-    max-height: 100%;
+    max-height: 75dvh;
+    width: auto;
+    height: auto;
     object-fit: contain;
+    display: block;
 }
 /*閉じるボタン*/
 .close-btn {
@@ -203,5 +206,34 @@ html {
     font-weight: bold;
     color: #fff;
     margin: 0;
+}
+@media screen and (max-width: 400px) {
+    .photo {
+        width: 32%;
+        max-width: 130px;
+    }
+    .photo1 {
+        top: 12%;
+        left: 10%;
+    }
+    .photo2 {
+        top: 38%;
+        right: 10%;
+    }
+    .photo3 {
+        bottom: 18%;
+        left: 12%;
+    }
+    .paw {
+        font-size: 50px;
+    }
+    .next-btn {
+        min-width: 110px;
+        min-height: 50px;
+        font-size: 18px;
+    }
+    .summary h1 {
+        font-size: 42px;
+    }
 }
 
