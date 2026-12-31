@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+    <meta charset="UTF-8">
+    <!--スマホの画面幅に合わせて表示-->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+    <title>アルバム</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main class="album">
+        <!--犬１テラコッタ-->
+        <section class="album-page dog1" id="page1">
+            <!--右上肉球-->
+            <div class="paw paw-top">🐾</div>
+            <!--左下肉球-->
+            <div class="paw paw-bottom">🐾</div>
+            <div class="photo photo1">
+                <img src="./img/おいちゃん1.jpg" alt="おいちゃん1">
+            </div>
+            <div class="photo photo2">
+                <img src="./img/おいちゃん2.jpg" alt="おいちゃん2">
+            </div>
+            <div class="photo photo3">
+                <img src="./img/おいちゃん3.jpg" alt="おいちゃん3">
+            </div>
+            <button class="next-btn" type="button" data-next="page2">次へ →</button>
+        </section>
+
+        <!--犬２アプリコット-->
+        <section class="album-page dog2" id="page2">
+            <!--右上肉球-->
+            <div class="paw paw-top">🐾</div>
+            <!--左下肉球-->
+            <div class="paw paw-bottom">🐾</div>
+            <div class="photo photo1">
+                <img src="./img/先代もも.jpg" alt="先代もも">
+            </div>
+            <div class="photo photo2">
+                <img src="./img/先代もも4.JPG" alt="先代もも">
+            </div>
+            <div class="photo photo3">
+                <img src="./img/先代もも3.JPG" alt="先代もも">
+            </div>
+            <button class="next-btn" type="button" data-next="page3">次へ →</button>
+        </section>
+
+        <!--犬３ピンク-->
+        <section class="album-page dog3" id="page3">
+            <!--右上肉球-->
+            <div class="paw paw-top">🐾</div>
+            <!--左下肉球-->
+            <div class="paw paw-bottom">🐾</div>
+            <div class="photo photo1">
+                <img src="./img/こい.JPG" alt="こい">
+            </div>
+            <div class="photo photo2">
+                <img src="./img/こい1.JPG" alt="こい">
+            </div>
+            <div class="photo photo3">
+                <img src="./img/こい3.JPG" alt="こい">
+            </div>
+            <button class="next-btn" type="button" data-next="page4">次へ →</button>
+        </section>
+
+        <!--犬4キャメル-->
+        <section class="album-page dog4" id="page4">
+            <!--右上肉球-->
+            <div class="paw paw-top">🐾</div>
+            <!--左下肉球-->
+            <div class="paw paw-bottom">🐾</div>
+            <div class="photo photo1">
+                <img src="./img/もも4.JPG" alt="もも">
+            </div>
+            <div class="photo photo2">
+                <img src="./img/もも2.JPG" alt="もも">
+            </div>
+            <div class="photo photo3">
+                <img src="./img/もも1.JPG" alt="もも">
+            </div>
+            <button class="next-btn" type="button" data-next="page5">次へ →</button>
+        </section>
+
+        <!--まとめ-->
+        <section class="album-page summary" id="page5">
+            <h1>おしまい</h1>
+            <button class="next-btn" type="button" data-next="page1">最初に戻る</button>
+        </section>
+    </main>
+
+    <!--写真拡大表示-->
+    <div class="photo-modal" id="photomodal" hidden>
+        <button class="close-btn" type="button">✖ 閉じる</button>
+        <img id="modalImage" alt="拡大写真">
+    </div>
+    <!--js読み込み-->
+    <script src="./js/script.js"></script>
+    </body>
+</html>

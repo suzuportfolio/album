@@ -1,0 +1,207 @@
+/*全要素のサイズ計算統一*/
+* {
+    box-sizing: border-box;
+}
+/*ページ全体の基本設定*/
+html {
+    scroll-behavior: smooth;
+}
+/*余白なし、基本フォントしよう*/
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #49352c;
+    background-color: #fff8ef;
+}
+/*アルバム全体*/
+.album {
+    width: 100%;
+}
+/*各ペットページ*/
+.album-page {
+    position: relative;
+    /*スマホの高さ基準に*/
+    min-height: 100svh;
+    width: 100%;
+    padding: 24px;
+    /*ページ内容要素の配置基準*/
+    overflow: hidden;
+}
+/*ページごとの背景色*/
+.dog1 {
+    background-color: #7fffff;
+}
+.dog2 {
+    background-color: #7fff7f;
+}
+.dog3 {
+    background-color: #bfff7f;
+}
+.dog4 {
+    background-color: #ffff7f;
+}
+.summary {
+    background-color: #ffbf7f;
+}
+/*写真デザイン*/
+.photo {
+    position: absolute;
+    /*写真の大きさ*/
+    width: 34%;
+    max-width: 150px;
+    aspect-ratio: 3 / 4;
+    /*写真がない間の仮の色*/
+    background-color: antiquewhite;
+    /*白縁*/
+    border: 7px solid white;
+    /*影*/
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.15);
+}
+/*マステ*/
+.photo::before {
+    content: "";
+    position: absolute;
+    width: 65%;
+    height: 15px;
+    background-color: #fff;
+    /*写真の上中央に配置*/
+    top: -13px;
+    left: 17%;
+    /*写真より手前*/
+    z-index: 2;
+}
+/*写真１左上*/
+.photo1 {
+    top: 12%;
+    left: 12%;
+    transform: rotate(-10deg);
+}
+/*写真2右中央*/
+.photo2 {
+    top: 38%;
+    right: 15%;
+    transform: rotate(12deg);
+}
+/*写真3左下*/
+.photo3 {
+    bottom: 16%;
+    left: 15%;
+    transform: rotate(-8deg);
+}
+/*肉球*/
+.paw {
+    position: absolute;
+    font-size: 65px;
+    /*ページごとの背景になじむ色*/
+    color: #367020;
+    /*写真、ボタンより後ろ*/
+    z-index: 0;
+    /*タッチ操作を妨げない*/
+    pointer-events: none;
+}
+/*右上肉球*/
+.paw-top {
+    top: 3%;
+    right: 5%;
+    transform: rotate(15deg);
+}
+/*左下肉球*/
+.paw-bottom {
+    bottom: 3%;
+    left: 3%;
+    transform: rotate(-20deg);
+}
+/*ボタン*/
+.next-btn {
+    position: absolute;
+    /*右下配置*/
+    right: 7%;
+    bottom: 5%;
+    /*ボタン大きさ*/
+    min-width: 120px;
+    min-height: 55px;
+    border-radius: 30px;
+    border: none;
+    background-color: #ff7f7f;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 5;
+    /*タッチでできる*/
+    cursor: pointer;
+}
+/*スクロールスナップ*/
+html {
+    /*縦方向にスクロールしたときページの位置に吸着する*/
+    scroll-snap-type: y proximity;
+}
+/*各ページの先頭で止まる*/
+.album-page {
+    scroll-snap-align: start;
+}
+/*写真表示設定*/
+/*枠に画像埋める*/
+.photo img {
+    width: 100%;
+    height: 100%;
+    /*枠に合わせて切り抜き*/
+    object-fit: cover;
+    /*画像下余白なし*/
+    display: block;
+}
+/*写真タッチ*/
+.photo {
+    cursor: pointer;
+}
+/*写真拡大*/
+.photo-modal {
+    position: fixed;
+    inset: 0;
+    /*画面全体暗く*/
+    background-color: rgba(0, 0, 0, 0.85);
+    /*写真中央配置*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*他の要素より手前に*/
+    z-index: 1000;
+    padding: 70px 15px 20px;
+}
+/*hidden属性がついている間は非表示*/
+.photo-modal[hidden] {
+    display: none;
+}
+/*拡大した写真*/
+.photo-modal img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+/*閉じるボタン*/
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    min-width: 100px;
+    min-height: 50px;
+    border: none;
+    border-radius: 25px;
+    background-color: #fff8ef;
+    color: #49352c;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+} 
+.summary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.summary h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+}
+
